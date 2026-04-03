@@ -1,0 +1,97 @@
+.projects-panel {
+  padding: 2rem;
+  background: rgba(8, 16, 28, 0.76);
+  border-radius: 24px;
+  border: 1px solid rgba(62, 230, 255, 0.16);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 28px rgba(0, 0, 0, 0.3);
+}
+
+.projects-panel h1 {
+  margin-top: 0;
+  text-align: center;
+  font-size: 2.7rem;
+  color: #eef8ff;
+  text-shadow: 0 0 14px rgba(62, 230, 255, 0.35);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.3rem;
+  margin-top: 2rem;
+}
+
+.project-card {
+  padding: 1.4rem;
+  border-radius: 18px;
+  color: #eef8ff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  border: 1px solid transparent;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+.project-card h2 {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+}
+
+.project-card p {
+  line-height: 1.65;
+  color: #d8ebf7;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 0.8rem;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* different gem types */
+.project-card.cyan {
+  background: linear-gradient(180deg, rgba(23, 69, 92, 0.95), rgba(9, 21, 33, 0.95));
+  border-color: rgba(62, 230, 255, 0.32);
+  box-shadow: 0 0 18px rgba(62, 230, 255, 0.14);
+}
+
+.project-card.cyan h2,
+.project-card.cyan a {
+  color: #3ee6ff;
+}
+
+.project-card.purple {
+  background: linear-gradient(180deg, rgba(58, 35, 99, 0.96), rgba(13, 18, 35, 0.96));
+  border-color: rgba(155, 92, 255, 0.34);
+  box-shadow: 0 0 18px rgba(155, 92, 255, 0.14);
+}
+
+.project-card.purple h2,
+.project-card.purple a {
+  color: #b68cff;
+}
+
+.project-card.red {
+  background: linear-gradient(180deg, rgba(88, 24, 46, 0.96), rgba(23, 13, 25, 0.96));
+  border-color: rgba(255, 75, 125, 0.34);
+  box-shadow: 0 0 18px rgba(255, 75, 125, 0.13);
+}
+
+.project-card.red h2,
+.project-card.red a {
+  color: #ff6f98;
+}
+
+.project-card.orange {
+  background: linear-gradient(180deg, rgba(92, 57, 21, 0.96), rgba(29, 19, 12, 0.96));
+  border-color: rgba(255, 179, 71, 0.34);
+  box-shadow: 0 0 18px rgba(255, 179, 71, 0.14);
+}
+
+.project-card.orange h2,
+.project-card.orange a {
+  color: #ffbf5e;
+}
