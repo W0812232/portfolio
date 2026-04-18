@@ -95,3 +95,83 @@
 .project-card.orange a {
   color: #ffbf5e;
 }
+
+.project-card a {
+  display: inline-block;
+  margin-top: 0.8rem;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #eef8ff;
+
+  transition: 0.25s ease;
+}
+
+.project-card a:hover {
+  background: rgba(255,255,255,0.15);
+  color: #3ee6ff;
+}
+.project-card.green {
+  background: linear-gradient(
+    180deg,
+    rgba(18, 56, 43, 0.96),
+    rgba(10, 24, 20, 0.96)
+  );
+  border: 1px solid rgba(82, 227, 140, 0.35);
+  box-shadow: 0 0 18px rgba(82, 227, 140, 0.15);
+}
+
+.project-card.green h2,
+.project-card.green a {
+  color: #52e38c;
+}
+.project-card.yellow {
+  background: linear-gradient(
+    180deg,
+    rgba(92, 74, 22, 0.96),
+    rgba(29, 23, 10, 0.96)
+  );
+  border: 1px solid rgba(255, 200, 80, 0.35);
+  box-shadow: 0 0 18px rgba(255, 200, 80, 0.15);
+}
+
+.project-card.yellow h2,
+.project-card.yellow a {
+  color: #ffcc66;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(255,255,255,0.1);
+}
+.project-card.brown {
+  background: linear-gradient(
+    180deg,
+    rgba(60, 42, 25, 0.96),
+    rgba(22, 15, 10, 0.96)
+  );
+  border: 1px solid rgba(180, 120, 70, 0.35);
+  box-shadow: 0 0 18px rgba(180, 120, 70, 0.15);
+}
+
+.project-card.brown h2,
+.project-card.brown a {
+  color: #c58a4a;
+}
+.project-card.pink {
+  background: linear-gradient(
+    180deg,
+    rgba(80, 20, 50, 0.96),
+    rgba(20, 10, 18, 0.96)
+  );
+  border: 1px solid rgba(255, 90, 160, 0.35);
+  box-shadow: 0 0 18px rgba(255, 90, 160, 0.15);
+}
+
+.project-card.pink h2,
+.project-card.pink a {
+  color: #ff6fa8;
+}
